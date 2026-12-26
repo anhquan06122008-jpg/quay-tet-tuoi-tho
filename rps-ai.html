@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>QUẨY TẾT TUỔI THƠ 2027</title>
+    </head>
+    <body>
+        <p class="can-giua"><strong>Đấu Trường Kéo Búa Bao AI</strong></p>
+
+    <p class="can-giua">
+    <button class="camera" type="button" onclick="init()">Bắt đầu game</button>
+    <button class="camera" type="button" onclick="stopCam()">Tắt game</button>
+    </p>
+
+        <!-- Hai hộp trống để JavaScript tự nhét khung hình webcam và chữ Kéo/Búa/Bao vào -->
+        <div id="webcam-container"></div>
+        <div id="label-container"></div>
+
+        <!-- Cụm nút chơi game & hiển thị kết quả trận đấu -->
+    <p class="can-giua">
+    <button class="camera" type="button" onclick="chupVaSoSanh()">Chụp và So sánh</button>
+    </p>
+        <!-- Ô hiện trạng thái và kết quả Thắng / Thua / Hòa -->
+        <p id="thong-bao">Chưa bắt đầu ván nào.</p>
+
+        <!-- Luôn đặt toàn bộ thẻ <script> ở cuối cùng ngay trên </body> -->
+        <!-- Nạp 2 thư viện AI của Google -->
+        <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+        <!-- Nối file JavaScript tự viết của bạn -->
+        <script src="script1.js"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+<a class="camera" href="index.html">Quay lại trang chủ</a>
+    </body>
+</html>
